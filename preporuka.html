@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="preporuka.css">
+    <title>Preporuka filma</title>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <img class="logo" src="img/Gemini_Generated_Image_hqjwanhqjwanhqjw.png" alt="Logo">
+
+            <nav>
+                <a href="index.html">POČETNA</a>
+                <a href="filmovi.html">FILMOVI</a>
+                <a href="dogadjaji.html">DOGAĐAJI</a>
+                <a href="klub.html">KLUB</a>
+                <a href="preporuka.html">PREPORUKA</a>
+                <a href="kontakt.html">KONTAKT</a>
+            </nav>
+
+            <button class="login">PRIJAVI SE</button>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <h1>Preporuka filmova</h1>
+        <p>Izaberite kakav film želite da gledate!</p>
+
+        <label>Izaberite žanr filma:</label>
+
+        <select id="zanr">
+            <option value="">Izaberite žanr</option>
+            <option value="akcija">Akcija</option>
+            <option value="animirani">Animirani</option>
+            <option value="avantura">Avantura</option>
+            <option value="komedija">Komedija</option>
+            <option value="triler">Triler</option>
+        </select>
+
+        <label>Izaberite tip filma:</label>
+
+        <select id="tip">
+            <option value="">Izaberite tip</option>
+            <option value="uzbudljiv">Uzbudljiv</option>
+            <option value="zabavan">Zabavan</option>
+            <option value="porodicni">Porodični</option>
+        </select>
+
+        <button id="preporuci">Pokaži preporuku</button>
+
+        <h3 style="margin-top: 20px;" id="rezultat"></h3>
+
+        <div class="film">
+            <img id="slika" src="" alt="">
+
+            <h2 style="color: white;" id="naziv"></h2>
+        </div>
+
+    </div>
+
+        <footer>
+        <img class="logo" src="img/Gemini_Generated_Image_hqjwanhqjwanhqjw.png" alt="Logo">
+        <p>© 2026 Djoleplexx | Sva prava zadržana.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
